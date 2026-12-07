@@ -118,10 +118,10 @@ I want to become an engineer who understands **why a system works**, not only ho
 </p>
 
 <!-- GITA_QUOTE_START -->
-<p align="center"><b>योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय।</b></p>
-<p align="center"><i>योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय। सिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते॥</i></p>
-<p align="center"><b>Bhagavad Gita 2.48</b></p>
-<p align="center">Act with steadiness, letting go of attachment; remain balanced in success and failure.</p>
+<p align="center"><b>यत्र योगेश्वरः कृष्णो यत्र पार्थो धनुर्धरः।</b></p>
+<p align="center"><i>यत्र योगेश्वरः कृष्णो यत्र पार्थो धनुर्धरः। तत्र श्रीर्विजयो भूतिर्ध्रुवा नीतिर्मतिर्मम॥</i></p>
+<p align="center"><b>Bhagavad Gita 18.78</b></p>
+<p align="center">Where there is wisdom together with determined effort, there are prosperity, victory, and sound judgment.</p>
 <!-- GITA_QUOTE_END -->
 
 <p align="center"><img src="https://raw.githubusercontent.com/ADxSD-143/ADxSD-143/main/assets/chakra.svg" width="72" alt="Sudarshan Chakra" /></p>
