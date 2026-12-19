@@ -118,10 +118,10 @@ I want to become an engineer who understands **why a system works**, not only ho
 </p>
 
 <!-- GITA_QUOTE_START -->
-<p align="center"><b>बुद्धियुक्तो जहातीह उभे सुकृतदुष्कृते।</b></p>
-<p align="center"><i>बुद्धियुक्तो जहातीह उभे सुकृतदुष्कृते। तस्माद्योगाय युज्यस्व योगः कर्मसु कौशलम्॥</i></p>
-<p align="center"><b>Bhagavad Gita 2.50</b></p>
-<p align="center">Yoga is skill in action. Strive for it with a steady mind.</p>
+<p align="center"><b>यत्र योगेश्वरः कृष्णो यत्र पार्थो धनुर्धरः।</b></p>
+<p align="center"><i>यत्र योगेश्वरः कृष्णो यत्र पार्थो धनुर्धरः। तत्र श्रीर्विजयो भूतिर्ध्रुवा नीतिर्मतिर्मम॥</i></p>
+<p align="center"><b>Bhagavad Gita 18.78</b></p>
+<p align="center">Where there is wisdom together with determined effort, there are prosperity, victory, and sound judgment.</p>
 <!-- GITA_QUOTE_END -->
 
 <p align="center"><img src="https://raw.githubusercontent.com/ADxSD-143/ADxSD-143/main/assets/chakra.svg" width="72" alt="Sudarshan Chakra" /></p>
