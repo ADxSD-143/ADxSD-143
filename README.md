@@ -1,4 +1,4 @@
-<img width="100%" src="https://raw.githubusercontent.com/ADxSD-143/ADxSD-143/main/assets/peacock-orbit.svg" alt="Aditya Narayan · IIIT Bhubaneswar · Machine learning, NLP and open source" />
+<img width="100%" src="https://raw.githubusercontent.com/ADxSD-143/ADxSD-143/main/assets/vishnu.jpg" alt="Aditya Narayan · Machine learning and NLP · Vishnu framed by a golden black hole" />
 
 <p align="center">
   <a href="https://www.linkedin.com/in/aditya-narayan-laha-b8a3a0384/"><b>LinkedIn</b></a> &nbsp; · &nbsp;
@@ -6,47 +6,43 @@
   <a href="https://www.instagram.com/adiityanarayan/">Instagram</a>
 </p>
 
-**What makes two things similar?** I’ve asked that question about trading days and movies. The fun part is deciding what the model gets to see.
+<h3 align="center">ॐ नमो नारायणाय</h3>
 
-I’m Aditya, a computer science student at **IIIT Bhubaneswar**. I build small, interactive ML apps so you can change an input and see where the model surprises you.
+<p align="center">I’m <b>Aditya</b>, a computer science student at <b>IIIT Bhubaneswar</b>.<br>
+I build machine learning apps and study how models decide what belongs together.</p>
 
-## Selected work
+<h2 align="center">✦ &nbsp; Two ways to measure similarity &nbsp; ✦</h2>
 
-### 01 &nbsp; QuantLens
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/ADxSD-143/quantlens"><img width="100%" src="https://raw.githubusercontent.com/ADxSD-143/ADxSD-143/main/assets/quantlens.jpg" alt="QuantLens" /></a>
+<br><br>
+<b>Can two trading days look alike years apart?</b>
+<p>I used K-means to group days by market signals like volatility and momentum. Pick a stock to see how it moved between groups.</p>
+<a href="https://quantlens-adxsd.streamlit.app/"><b>Explore the market ↗</b></a> · <a href="https://github.com/ADxSD-143/quantlens">Code</a>
+</td>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/ADxSD-143/movie-recommendation-system"><img width="100%" src="https://raw.githubusercontent.com/ADxSD-143/ADxSD-143/main/assets/movies.jpg" alt="Movie Recommender" /></a>
+<br><br>
+<b>Can you recommend a film without ratings?</b>
+<p>I turned plot, genre and cast details into word counts. Pick a favorite to see the five films closest to it by cosine similarity.</p>
+<a href="https://movie-recommendation-system-adxsd.streamlit.app/"><b>Find a film ↗</b></a> · <a href="https://github.com/ADxSD-143/movie-recommendation-system">Code</a>
+</td>
+</tr>
+</table>
 
-**Can two trading days look alike years apart?** I used K-means to group days by returns, volatility, momentum and other market signals. The dashboard shows how often the market moved between those groups and how deep the losses ran.
+<h3 align="center">Tools I work with</h3>
 
-> **Try it** &nbsp; Pick one stock and change the date range. Does the most volatile group also have the largest drawdown?
+<p align="center">
+  <a href="https://github.com/tandpfun/skill-icons"><img src="https://skillicons.dev/icons?i=python,cpp,sklearn,fastapi,postgres,docker,git,linux&amp;theme=dark" alt="Python, C++, scikit-learn, FastAPI, PostgreSQL, Docker, Git and Linux" /></a>
+</p>
 
-[Explore the dashboard ↗](https://quantlens-adxsd.streamlit.app/) &nbsp; · &nbsp; [Read the code](https://github.com/ADxSD-143/quantlens)
+<p align="center">Follow me here for more ML experiments, or <a href="mailto:B125006@iiit-bh.ac.in">get in touch</a> to build something together.</p>
 
-### 02 &nbsp; Movie Recommendation System
+<img width="100%" src="https://raw.githubusercontent.com/ADxSD-143/ADxSD-143/main/assets/krishna.jpg" alt="Krishna plays the flute beneath an infinity of stars between the sun and moon" />
 
-**What would you recommend without a single user rating?** I turned plot summaries, genres, keywords, cast and directors into word-count vectors. The app uses cosine similarity to find the five closest matches.
-
-> **Try it** &nbsp; Pick a film you know by heart. Do the recommendations share its story, its cast, or just its genre?
-
-[Find a movie ↗](https://movie-recommendation-system-adxsd.streamlit.app/) &nbsp; · &nbsp; [Read the code](https://github.com/ADxSD-143/movie-recommendation-system)
-
-<details>
-<summary><b>Inside my toolkit</b></summary>
-
-- **Data and models** &nbsp; Python, NumPy, pandas, scikit-learn, NLTK
-- **Apps and APIs** &nbsp; Streamlit, Plotly, FastAPI, PostgreSQL
-- **Development** &nbsp; C++, Git, Docker, Linux
-
-</details>
-
-## Let’s compare notes
-
-Found a movie match that makes no sense? [Send me the pair](mailto:B125006@iiit-bh.ac.in?subject=Movie%20recommendation) and tell me what you expected. I’d love to hear which detail you think the model missed.
-
-**Follow me on GitHub** for more experiments with machine learning and language. I’m also open to collaborating on open-source ML tools.
-
----
-
-<p align="center"><img src="https://raw.githubusercontent.com/ADxSD-143/ADxSD-143/main/assets/feather.svg" width="64" alt="" /></p>
-<p align="center"><b>A verse I’m reflecting on today</b></p>
+<h3 align="center">🪷 &nbsp; Today’s verse from the Bhagavad Gita</h3>
 
 <!-- GITA_QUOTE_START -->
 <p align="center"><b>ब्रह्मण्याधाय कर्माणि सङ्गं त्यक्त्वा करोति यः।</b></p>
