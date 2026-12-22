@@ -118,10 +118,10 @@ I want to become an engineer who understands **why a system works**, not only ho
 </p>
 
 <!-- GITA_QUOTE_START -->
-<p align="center"><b>ब्रह्मण्याधाय कर्माणि सङ्गं त्यक्त्वा करोति यः।</b></p>
-<p align="center"><i>ब्रह्मण्याधाय कर्माणि सङ्गं त्यक्त्वा करोति यः। लिप्यते न स पापेन पद्मपत्रमिवाम्भसा॥</i></p>
-<p align="center"><b>Bhagavad Gita 5.10</b></p>
-<p align="center">One who acts without attachment stays untouched, like a lotus leaf in water.</p>
+<p align="center"><b>विद्याविनयसम्पन्ने ब्राह्मणे गवि हस्तिनि।</b></p>
+<p align="center"><i>विद्याविनयसम्पन्ने ब्राह्मणे गवि हस्तिनि। शुनि चैव श्वपाके च पण्डिताः समदर्शिनः॥</i></p>
+<p align="center"><b>Bhagavad Gita 5.18</b></p>
+<p align="center">The wise see all beings with an equal eye, whether learned, humble, or otherwise.</p>
 <!-- GITA_QUOTE_END -->
 
 <p align="center"><img src="https://raw.githubusercontent.com/ADxSD-143/ADxSD-143/main/assets/chakra.svg" width="72" alt="Sudarshan Chakra" /></p>
