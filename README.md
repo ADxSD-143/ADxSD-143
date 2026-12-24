@@ -118,10 +118,10 @@ I want to become an engineer who understands **why a system works**, not only ho
 </p>
 
 <!-- GITA_QUOTE_START -->
-<p align="center"><b>दुःखेष्वनुद्विग्नमनाः सुखेषु विगतस्पृहः।</b></p>
-<p align="center"><i>दुःखेष्वनुद्विग्नमनाः सुखेषु विगतस्पृहः। वीतरागभयक्रोधः स्थितधीर्मुनिरुच्यते॥</i></p>
-<p align="center"><b>Bhagavad Gita 2.56</b></p>
-<p align="center">One who is undisturbed in sorrow, free from craving in joy, and free from fear and anger is steady in wisdom.</p>
+<p align="center"><b>योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय।</b></p>
+<p align="center"><i>योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय। सिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते॥</i></p>
+<p align="center"><b>Bhagavad Gita 2.48</b></p>
+<p align="center">Act with steadiness, letting go of attachment; remain balanced in success and failure.</p>
 <!-- GITA_QUOTE_END -->
 
 <p align="center"><img src="https://raw.githubusercontent.com/ADxSD-143/ADxSD-143/main/assets/chakra.svg" width="72" alt="Sudarshan Chakra" /></p>
