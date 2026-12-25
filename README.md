@@ -86,12 +86,12 @@ I want to become an engineer who understands **why a system works**, not only ho
 ## 📊 Karma-Lekha · GitHub Activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ADxSD-143&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080d18&title_color=68D9D0&icon_color=c49a48&hide_rank=true&hide=contribs" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ADxSD-143&layout=compact&theme=tokyonight&hide_border=true&bg_color=080d18&title_color=68D9D0&hide=TypeScript" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ADxSD-143&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080d18&title_color=68D9D0&icon_color=c49a48&hide_rank=true&hide=contribs&cache_seconds=21600" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ADxSD-143&layout=compact&theme=tokyonight&hide_border=true&bg_color=080d18&title_color=68D9D0&hide=TypeScript&cache_seconds=21600" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ADxSD-143&theme=tokyonight&hide_border=true&background=080d18&ring=68D9D0&fire=c49a48&currStreakLabel=68D9D0&v=20261018" alt="GitHub contribution streak" width="76%" />
+  <img src="https://streak-stats.demolab.com?user=ADxSD-143&theme=tokyonight&hide_border=true&background=080d18&ring=68D9D0&fire=c49a48&currStreakLabel=68D9D0&v=20261225" alt="GitHub contribution streak" width="76%" />
 </p>
 
 <p align="center">
