@@ -86,7 +86,7 @@ I want to become an engineer who understands **why a system works**, not only ho
 ## 📊 Karma-Lekha · GitHub Activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ADxSD-143&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080d18&title_color=68D9D0&icon_color=c49a48&hide_rank=true&hide=contribs&cache_seconds=21600" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ADxSD-143&show_icons=true&show=stars,commits,prs,issues,contribs&theme=tokyonight&hide_border=true&bg_color=080d18&title_color=68D9D0&icon_color=c49a48&cache_seconds=21600" alt="GitHub stats: stars, commits, pull requests, issues and contributions" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ADxSD-143&layout=compact&theme=tokyonight&hide_border=true&bg_color=080d18&title_color=68D9D0&hide=TypeScript&cache_seconds=21600" alt="Top languages" />
 </p>
 
