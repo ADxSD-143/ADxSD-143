@@ -89,6 +89,31 @@ I want to become an engineer who understands **why a system works**, not only ho
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=ADxSD-143&bg_color=080d18&color=68D9D0&line=68D9D0&point=c49a48&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
 </p>
 
+### Activity Overview
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/overview.dark.svg" />
+    <img src="./assets/profile-cards/overview.light.svg" width="100%" alt="GitHub activity overview: contributions, stars, followers, pull requests, issues, repositories and recently active repositories" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/composition.dark.svg" />
+    <img src="./assets/profile-cards/composition.light.svg" width="100%" alt="GitHub contribution breakdown by commits, pull requests, issues, code reviews and private contributions" />
+  </picture>
+</p>
+
+### Most Active Repositories
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/repositories.dark.svg" />
+    <img src="./assets/profile-cards/repositories.light.svg" width="100%" alt="Repositories with the most recent GitHub commit activity" />
+  </picture>
+</p>
+
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=ADxSD-143&show_icons=true&show=stars,commits,prs,issues,contribs&theme=tokyonight&hide_border=true&bg_color=080d18&title_color=68D9D0&icon_color=c49a48&cache_seconds=21600" alt="GitHub stats: stars, commits, pull requests, issues and contributions" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ADxSD-143&layout=compact&theme=tokyonight&hide_border=true&bg_color=080d18&title_color=68D9D0&hide=TypeScript&cache_seconds=21600" alt="Top languages" />
