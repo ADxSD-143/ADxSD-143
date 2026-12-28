@@ -42,31 +42,6 @@ class Aditya(Arjuna):
 
 <p align="center"><img src="https://raw.githubusercontent.com/ADxSD-143/ADxSD-143/main/assets/divider.svg" width="100%" alt="" /></p>
 
-## 🌍 Open Source · Contributions
-
-<p align="center">
-  <a href="https://github.com/ML4SCI/DeepLense-AI-Scientist">
-    <img src="https://img.shields.io/badge/ML4SCI-DeepLense--AI--Scientist-176b75?style=for-the-badge&logo=github&logoColor=white" alt="ML4SCI DeepLense AI Scientist" />
-  </a>
-  <a href="https://github.com/ML4SCI/DeepLense-AI-Scientist/pull/951">
-    <img src="https://img.shields.io/badge/PR%20%23951-MERGED-2ea44f?style=for-the-badge&logo=github" alt="Pull request 951 merged" />
-  </a>
-</p>
-
-**[Fix: Reject unknown manifest conditions in saliency generation](https://github.com/ML4SCI/DeepLense-AI-Scientist/pull/951)**
-
-Contributed a validation fix to the ML4SCI scientific workflow framework. Added explicit condition-name validation in `images_from_manifest()`, with regression tests ensuring invalid selections fail before image hashing or output generation.
-
-- **Status:** Merged into the upstream `ML4SCI/DeepLense-AI-Scientist` repository.
-- **Verification:** Regression tests, full test suite, Ruff and CI checks passed.
-- **Recognition:** Maintainer review confirmed the tests caught 11 mutation variants.
-
-<p align="center">
-  <a href="https://github.com/ML4SCI/DeepLense-AI-Scientist/pull/951">View merged contribution ↗</a>
-</p>
-
-<p align="center"><img src="https://raw.githubusercontent.com/ADxSD-143/ADxSD-143/main/assets/divider.svg" width="100%" alt="" /></p>
-
 ## 🧠 Astra-Śastra · Skills & Tools
 
 <p align="center">
@@ -111,41 +86,12 @@ I want to become an engineer who understands **why a system works**, not only ho
 ## 📊 Karma-Lekha · GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ADxSD-143&bg_color=080d18&color=68D9D0&line=68D9D0&point=c49a48&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
-</p>
-
-### Activity Overview
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/overview.dark.svg" />
-    <img src="./assets/profile-cards/overview.light.svg" width="100%" alt="GitHub activity overview: contributions, stars, followers, pull requests, issues, repositories and recently active repositories" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/composition.dark.svg" />
-    <img src="./assets/profile-cards/composition.light.svg" width="100%" alt="GitHub contribution breakdown by commits, pull requests, issues, code reviews and private contributions" />
-  </picture>
-</p>
-
-### Most Active Repositories
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/repositories.dark.svg" />
-    <img src="./assets/profile-cards/repositories.light.svg" width="100%" alt="Repositories with the most recent GitHub commit activity" />
-  </picture>
-</p>
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ADxSD-143&show_icons=true&show=stars,commits,prs,issues,contribs&theme=tokyonight&hide_border=true&bg_color=080d18&title_color=68D9D0&icon_color=c49a48&cache_seconds=21600" alt="GitHub stats: stars, commits, pull requests, issues and contributions" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ADxSD-143&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080d18&title_color=68D9D0&icon_color=c49a48&hide_rank=true&hide=contribs&cache_seconds=21600" alt="GitHub stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ADxSD-143&layout=compact&theme=tokyonight&hide_border=true&bg_color=080d18&title_color=68D9D0&hide=TypeScript&cache_seconds=21600" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img height="170" src="https://streak-stats.demolab.com?user=ADxSD-143&theme=tokyonight&hide_border=true&background=080d18&ring=68D9D0&fire=c49a48&currStreakLabel=68D9D0&v=20261225" alt="GitHub contribution streak" width="76%" />
+  <img src="https://streak-stats.demolab.com?user=ADxSD-143&theme=tokyonight&hide_border=true&background=080d18&ring=68D9D0&fire=c49a48&currStreakLabel=68D9D0&v=20261225" alt="GitHub contribution streak" width="76%" />
 </p>
 
 <p align="center">
