@@ -42,6 +42,31 @@ class Aditya(Arjuna):
 
 <p align="center"><img src="https://raw.githubusercontent.com/ADxSD-143/ADxSD-143/main/assets/divider.svg" width="100%" alt="" /></p>
 
+## 🌍 Open Source · Contributions
+
+<p align="center">
+  <a href="https://github.com/ML4SCI/DeepLense-AI-Scientist">
+    <img src="https://img.shields.io/badge/ML4SCI-DeepLense--AI--Scientist-176b75?style=for-the-badge&logo=github&logoColor=white" alt="ML4SCI DeepLense AI Scientist" />
+  </a>
+  <a href="https://github.com/ML4SCI/DeepLense-AI-Scientist/pull/951">
+    <img src="https://img.shields.io/badge/PR%20%23951-MERGED-2ea44f?style=for-the-badge&logo=github" alt="Pull request 951 merged" />
+  </a>
+</p>
+
+**[Fix: Reject unknown manifest conditions in saliency generation](https://github.com/ML4SCI/DeepLense-AI-Scientist/pull/951)**
+
+Contributed a validation fix to the ML4SCI scientific workflow framework. Added explicit condition-name validation in `images_from_manifest()`, with regression tests ensuring invalid selections fail before image hashing or output generation.
+
+- **Status:** Merged into the upstream `ML4SCI/DeepLense-AI-Scientist` repository.
+- **Verification:** Regression tests, full test suite, Ruff and CI checks passed.
+- **Recognition:** Maintainer review confirmed the tests caught 11 mutation variants.
+
+<p align="center">
+  <a href="https://github.com/ML4SCI/DeepLense-AI-Scientist/pull/951">View merged contribution ↗</a>
+</p>
+
+<p align="center"><img src="https://raw.githubusercontent.com/ADxSD-143/ADxSD-143/main/assets/divider.svg" width="100%" alt="" /></p>
+
 ## 🧠 Astra-Śastra · Skills & Tools
 
 <p align="center">
