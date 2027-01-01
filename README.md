@@ -118,10 +118,10 @@ I want to become an engineer who understands **why a system works**, not only ho
 </p>
 
 <!-- GITA_QUOTE_START -->
-<p align="center"><b>सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज।</b></p>
-<p align="center"><i>सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज। अहं त्वां सर्वपापेभ्यो मोक्षयिष्यामि मा शुचः॥</i></p>
-<p align="center"><b>Bhagavad Gita 18.66</b></p>
-<p align="center">Surrender to the divine with trust, and do not grieve.</p>
+<p align="center"><b>कर्मण्यकर्म यः पश्येदकर्मणि च कर्म यः।</b></p>
+<p align="center"><i>कर्मण्यकर्म यः पश्येदकर्मणि च कर्म यः। स बुद्धिमान्मनुष्येषु स युक्तः कृत्स्नकर्मकृत्॥</i></p>
+<p align="center"><b>Bhagavad Gita 4.18</b></p>
+<p align="center">One who sees inaction in action and action in inaction is wise among people.</p>
 <!-- GITA_QUOTE_END -->
 
 <p align="center"><img src="https://raw.githubusercontent.com/ADxSD-143/ADxSD-143/main/assets/chakra.svg" width="72" alt="Sudarshan Chakra" /></p>
