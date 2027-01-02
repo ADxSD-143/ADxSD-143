@@ -118,10 +118,10 @@ I want to become an engineer who understands **why a system works**, not only ho
 </p>
 
 <!-- GITA_QUOTE_START -->
-<p align="center"><b>स्वे स्वे कर्मण्यभिरतः संसिद्धिं लभते नरः।</b></p>
-<p align="center"><i>स्वे स्वे कर्मण्यभिरतः संसिद्धिं लभते नरः। स्वकर्मनिरतः सिद्धिं यथा विन्दति तच्छृणु॥</i></p>
-<p align="center"><b>Bhagavad Gita 18.45</b></p>
-<p align="center">A person devoted to their own work attains perfection.</p>
+<p align="center"><b>युक्ताहारविहारस्य युक्तचेष्टस्य कर्मसु।</b></p>
+<p align="center"><i>युक्ताहारविहारस्य युक्तचेष्टस्य कर्मसु। युक्तस्वप्नावबोधस्य योगो भवति दुःखहा॥</i></p>
+<p align="center"><b>Bhagavad Gita 6.17</b></p>
+<p align="center">Balance in eating, recreation, work, and sleep makes discipline a remedy for suffering.</p>
 <!-- GITA_QUOTE_END -->
 
 <p align="center"><img src="https://raw.githubusercontent.com/ADxSD-143/ADxSD-143/main/assets/chakra.svg" width="72" alt="Sudarshan Chakra" /></p>
